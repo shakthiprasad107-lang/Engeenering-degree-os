@@ -1,0 +1,25 @@
+semester,course_code,course_name,credits,syllabus,status
+1,MA101,Engineering Mathematics I,4,Matrices; calculus; differential equations,Completed
+1,PH101,Engineering Physics,4,Waves; optics; semiconductors,Completed
+1,CS101,Programming Fundamentals,4,Algorithms; Python basics; problem solving,Completed
+2,MA201,Engineering Mathematics II,4,Transforms; vector calculus; numerical methods,Completed
+2,CS201,Data Structures,4,Arrays; linked lists; stacks; queues,Completed
+2,EC201,Digital Logic,3,Number systems; Boolean algebra; combinational circuits,Completed
+3,CS301,Data Structures and Applications,4,Trees; graphs; hashing; sorting,In Progress
+3,CS302,Object Oriented Programming,4,Classes; inheritance; polymorphism; exceptions,In Progress
+3,CS303,Computer Organization,4,CPU; memory; instruction cycle; I/O,Not Started
+4,CS401,Design and Analysis of Algorithms,4,Complexity; greedy; dynamic programming; graphs,Not Started
+4,CS402,Operating Systems,4,Processes; threads; scheduling; memory management,Not Started
+4,CS403,Database Management Systems,4,SQL; normalization; transactions; indexing,Not Started
+5,CS501,Computer Networks,4,OSI; TCP/IP; routing; transport layer,Not Started
+5,CS502,Software Engineering,4,Requirements; design; testing; agile,Not Started
+5,CS503,Theory of Computation,4,Automata; grammars; decidability,Not Started
+6,CS601,Machine Learning,4,Regression; classification; clustering; evaluation,Not Started
+6,CS602,Web Technologies,4,HTML; CSS; JavaScript; APIs,Not Started
+6,CS603,Compiler Design,4,Lexical analysis; parsing; code generation,Not Started
+7,CS701,Cloud Computing,4,Virtualization; containers; cloud services,Not Started
+7,CS702,Cyber Security,4,Cryptography; network security; secure systems,Not Started
+7,CS703,Project Phase I,4,Problem definition; literature review; design,Not Started
+8,CS801,Major Project,8,Implementation; testing; documentation; presentation,Not Started
+8,CS802,Internship / Elective,4,Industry practice; elective-specific topics,Not Started
+8,CS803,Professional Skills,2,Communication; teamwork; career readiness,Not Started
